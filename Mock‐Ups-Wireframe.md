@@ -58,7 +58,7 @@
 ![13 Desktop - View Membership - User View](https://github.com/user-attachments/assets/3dc0e43d-782f-4171-8022-b260aac26f26)
 <br>
 
-# Admin View
+# ADMIN VIEW
 
 <br>
 
