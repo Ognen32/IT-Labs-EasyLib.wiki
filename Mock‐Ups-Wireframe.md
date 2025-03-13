@@ -62,10 +62,34 @@
 
 <br>
 
-### 1. Desktop - Landing Page
-
+### 15. Desktop - Main - Admin View - Dropdown
+![15 Desktop - Main - Admin View - Dropdown (1)](https://github.com/user-attachments/assets/265b8165-55b8-4f00-b175-c3d43328e520)
 <br>
 
-### 1. Desktop - Landing Page
+### 16. Desktop - Book Management- Admin View
+![16 Desktop - Book Management- Admin View](https://github.com/user-attachments/assets/c81567c8-ca1a-4cbf-ba43-a7bb3987df47)
+<br>
 
+### 17. Desktop - Book Management - Book Properties- Admin View
+![17 Desktop - Book Management - Book Properties- Admin View (1)](https://github.com/user-attachments/assets/5548c75e-2a89-4c0d-805e-b992264b60aa)
+<br>
+
+### 18. Desktop - User Management- Admin View
+![18 Desktop - User Management- Admin View (1)](https://github.com/user-attachments/assets/2dc3aee8-8911-42b5-8c3f-55db5fa1a0fb)
+<br>
+
+### 19. Desktop - User Management- Admin View - Edit
+![19 Desktop - User Management- Admin View - Edit (1)](https://github.com/user-attachments/assets/7632fc11-9add-428f-91ed-4bfe0701bcf4)
+<br>
+
+### 20. Desktop - User Management- Admin View - Delete
+![20 Desktop - User Management- Admin View - Delete (2)](https://github.com/user-attachments/assets/926faa37-2410-47ce-a90e-f284c4d7ce08)
+<br>
+
+### 21. Desktop - User Transactions- Admin View
+![21 Desktop - User Transactions- Admin View (2)](https://github.com/user-attachments/assets/e8b22717-4771-4169-b81c-6f0fe28fcf92)
+<br>
+
+### 22. Desktop - User Memberships- Admin View
+![22 Desktop - User Memberships- Admin View (1)](https://github.com/user-attachments/assets/0f76ef0f-5234-4c58-b612-817c9932d3f6)
 <br>
